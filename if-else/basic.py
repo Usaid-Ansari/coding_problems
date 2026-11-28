@@ -14,16 +14,24 @@
 #     print("Negative number")
 
 # problem 3:
-marks = int(input("please enter your marks: "))
-if marks >= 90:
-    grade  = "A"
-elif marks >= 80:
-    grade = "B"
-elif marks >= 60:
-    grade = "C"
-elif marks >= 35:
-    grade = "D"
-else:
-    grade = "F"
+# marks = int(input("please enter your marks: "))
+# if marks >= 90:
+#     grade  = "A"
+# elif marks >= 80:
+#     grade = "B"
+# elif marks >= 60:
+#     grade = "C"
+# elif marks >= 35:
+#     grade = "D"
+# else:
+#     grade = "F"
     
-print("Grade: ", grade)
+# print("Grade: ", grade)
+
+# Problem 4:
+num = float(input("Enter a number: "))
+num = int(num)
+if num % 2 == 0:
+    print("Even Number")
+else:
+    print("Odd Number")
