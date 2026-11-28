@@ -7,8 +7,23 @@
 #     print("Adult")
 
 # problem 2: 
-number = int(input("please enter a number: "))
-if number >= 0:
-    print("Positive number")
-else: 
-    print("Negative number")
+# number = int(input("please enter a number: "))
+# if number >= 0:
+#     print("Positive number")
+# else: 
+#     print("Negative number")
+
+# problem 3:
+marks = int(input("please enter your marks: "))
+if marks >= 90:
+    grade  = "A"
+elif marks >= 80:
+    grade = "B"
+elif marks >= 60:
+    grade = "C"
+elif marks >= 35:
+    grade = "D"
+else:
+    grade = "F"
+    
+print("Grade: ", grade)
