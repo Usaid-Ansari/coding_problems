@@ -29,9 +29,18 @@
 # print("Grade: ", grade)
 
 # Problem 4:
-num = float(input("Enter a number: "))
-num = int(num)
-if num % 2 == 0:
-    print("Even Number")
+# num = float(input("Enter a number: "))
+# num = int(num)
+# if num % 2 == 0:
+#     print("Even Number")
+# else:
+#     print("Odd Number")
+
+# problem 5:
+temprature =  int(input("Enter the temperature: "))
+is_sunny = True
+
+if temprature  > 20 and is_sunny:
+    print("It's warm and sunny")
 else:
-    print("Odd Number")
+    print("It's not warm and sunny")
