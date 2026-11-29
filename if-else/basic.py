@@ -37,10 +37,11 @@
 #     print("Odd Number")
 
 # problem 5:
-temprature =  int(input("Enter the temperature: "))
-is_sunny = True
+temperature = int(input("Enter the temperature: "))
+sunny_input = input("Is it sunny? (yes/no): ").strip().lower()
+is_sunny = sunny_input == "yes"
 
-if temprature  > 20 and is_sunny:
+if temperature > 20 and is_sunny:
     print("It's warm and sunny")
 else:
     print("It's not warm and sunny")
