@@ -37,11 +37,25 @@
 #     print("Odd Number")
 
 # problem 5:
-temperature = int(input("Enter the temperature: "))
-sunny_input = input("Is it sunny? (yes/no): ").strip().lower()
-is_sunny = sunny_input == "yes"
+# temperature = int(input("Enter the temperature: "))
+# sunny_input = input("Is it sunny? (yes/no): ").strip().lower()
+# is_sunny = sunny_input == "yes"
 
-if temperature > 20 and is_sunny:
-    print("It's warm and sunny")
+# if temperature > 20 and is_sunny:
+#     print("It's warm and sunny")
+# else:
+#     print("It's not warm and sunny")
+
+
+#problem 6:
+num1 = int(input("Enter number 1: "))
+num2 = int(input("Enter number 2: "))
+
+if num1 > num2:
+    print(num1, "is greater than", num2)
+elif num2 > num1:
+    print(num2, "is greater than", num1)
+elif num1 == num2:
+    print("Both numbers are equal")
 else:
-    print("It's not warm and sunny")
+    print("Invalid input")
