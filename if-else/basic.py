@@ -68,25 +68,52 @@
 #     print(number, "is not divisible")
 
 # problem 8:
-number = 10
-second_number = 10
-first_array = []
-second_array = []
+# number = 10
+# second_number = 10
+# first_array = []
+# second_array = []
 
-if number > 15:
-    print("1")
+# if number > 15:
+#     print("1")
 
-if first_array:
-    print("2")
+# if first_array:
+#     print("2")
 
-if len(second_array) == 2:
-    print("3")
+# if len(second_array) == 2:
+#     print("3")
 
-if len(first_array) + len(second_array) == 5:
-    print("4")
+# if len(first_array) + len(second_array) == 5:
+#     print("4")
 
-if first_array and first_array[0] == 1:
-    print("5")
+# if first_array and first_array[0] == 1:
+#     print("5")
 
-if not second_number:
-    print("6")
+# if not second_number:
+#     print("6")
+
+# problem 9: 
+num1 = int(input("Enter number 1 : "))  # 20
+num2 = int(input("Enter number 2 : "))  # 10
+num3 = int(input("Enter number 3 : "))  # 5 
+
+if num1 == num2 == num3:
+    print("All three numbers are equal")
+
+elif num1 == num2 and num1 > num3:
+    print(num1, "and", num2, "are equal and greatest")
+
+elif num2 == num3 and num2 > num1:
+    print(num2, "and", num3, "are equal and greatest")
+
+elif num1 == num3 and num1 > num2:
+    print(num1, "and", num3, "are equal and greatest")
+
+elif num1 > num2 and num1 > num3:
+    print(num1, "is the greatest number")
+
+elif num2 > num1 and num2 > num3:
+    print(num2, "is the greatest number")
+
+else:
+    print(num3, "is the greatest number")
+
