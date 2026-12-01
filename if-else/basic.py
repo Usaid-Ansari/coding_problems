@@ -118,8 +118,16 @@
 #     print(num3, "is the greatest number")
 
 # problem 10
-age = 22
-is_student = False
-has_discount_code = True
-if(age < 18 or age > 65) and not is_student or has_discount_code: 
-    print("Discount applies")
+# age = 22
+# is_student = False
+# has_discount_code = True
+# if(age < 18 or age > 65) and not is_student or has_discount_code: 
+#     print("Discount applies")
+
+# problem 11
+temperature = 25
+is_raining = False
+is_weekend = True
+
+if (temperature > 20 and not is_raining) or is_weekend:
+  print("Great day for outdoor activities!")
