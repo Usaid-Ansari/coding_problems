@@ -92,28 +92,34 @@
 #     print("6")
 
 # problem 9: 
-num1 = int(input("Enter number 1 : "))  # 20
-num2 = int(input("Enter number 2 : "))  # 10
-num3 = int(input("Enter number 3 : "))  # 5 
+# num1 = int(input("Enter number 1 : "))  # 20
+# num2 = int(input("Enter number 2 : "))  # 10
+# num3 = int(input("Enter number 3 : "))  # 5 
 
-if num1 == num2 == num3:
-    print("All three numbers are equal")
+# if num1 == num2 == num3:
+#     print("All three numbers are equal")
 
-elif num1 == num2 and num1 > num3:
-    print(num1, "and", num2, "are equal and greatest")
+# elif num1 == num2 and num1 > num3:
+#     print(num1, "and", num2, "are equal and greatest")
 
-elif num2 == num3 and num2 > num1:
-    print(num2, "and", num3, "are equal and greatest")
+# elif num2 == num3 and num2 > num1:
+#     print(num2, "and", num3, "are equal and greatest")
 
-elif num1 == num3 and num1 > num2:
-    print(num1, "and", num3, "are equal and greatest")
+# elif num1 == num3 and num1 > num2:
+#     print(num1, "and", num3, "are equal and greatest")
 
-elif num1 > num2 and num1 > num3:
-    print(num1, "is the greatest number")
+# elif num1 > num2 and num1 > num3:
+#     print(num1, "is the greatest number")
 
-elif num2 > num1 and num2 > num3:
-    print(num2, "is the greatest number")
+# elif num2 > num1 and num2 > num3:
+#     print(num2, "is the greatest number")
 
-else:
-    print(num3, "is the greatest number")
+# else:
+#     print(num3, "is the greatest number")
 
+# problem 10
+age = 22
+is_student = False
+has_discount_code = True
+if(age < 18 or age > 65) and not is_student or has_discount_code: 
+    print("Discount applies")
