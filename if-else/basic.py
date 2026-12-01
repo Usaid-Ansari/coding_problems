@@ -133,11 +133,27 @@
 #   print("Great day for outdoor activities!")
 
 # problem 12
-username = "usaid"
-password = "secret@123"
-is_verified = False
+# username = "usaid"
+# password = "secret@123"
+# is_verified = False
 
-if username or password and is_verified:
-    print("Login successful")
+# if username or password and is_verified:
+#     print("Login successful")
+# else:
+#     print("Login failed")
+
+# problem 13
+# Inside the editor, complete the following steps:
+# 1.Create a variable age with the value 20
+# 2.Write an if statement that prints "Child" if age is less than 13
+# 3.Add an elif that prints "Teenager" if age is less than 18
+# 4.Add an else that prints "Adult"
+
+age = int(input("Enter age : "))
+
+if age < 13:
+	print("Child")
+elif age < 18:
+	print("Teenager")
 else:
-    print("Login failed")
+	print("Adult")
