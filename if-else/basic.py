@@ -125,9 +125,19 @@
 #     print("Discount applies")
 
 # problem 11
-temperature = 25
-is_raining = False
-is_weekend = True
+# temperature = 25
+# is_raining = False
+# is_weekend = True
 
-if (temperature > 20 and not is_raining) or is_weekend:
-  print("Great day for outdoor activities!")
+# if (temperature > 20 and not is_raining) or is_weekend:
+#   print("Great day for outdoor activities!")
+
+# problem 12
+username = "usaid"
+password = "secret@123"
+is_verified = False
+
+if username or password and is_verified:
+    print("Login successful")
+else:
+    print("Login failed")
