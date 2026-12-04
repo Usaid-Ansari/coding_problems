@@ -15,7 +15,7 @@ temp = int(input("Enter Temprature : "))
 
 if temp > 30:
     print("Hot")
-elif temp > 15 and temp < 30:
+elif temp >= 15 and temp <= 30:
     print("Moderate")
 else:
     print("Cold")
