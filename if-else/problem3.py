@@ -12,10 +12,7 @@ elif units > 0 and units <= 100:
 elif units <= 200:
     bill = (100 * 5) + (units - 100) * 7
 
-elif units > 200:
-    bill = (100 * 5) + (100 * 7) + (units - 200) * 10
-
 else:
-    bill = 0
+    bill = (100 * 5) + (100 * 7) + (units - 200) * 10
 
 print("Total Electricity Bill: ₹", bill)
