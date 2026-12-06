@@ -8,16 +8,43 @@
 #     print("No discount")
 
 # Number Classification
-num = int(input("Enter number : "))
+# num = int(input("Enter number : "))
 
-if num > 0 and num % 2 == 0:
-    print("Positive Even")
+# if num > 0 and num % 2 == 0:
+#     print("Positive Even")
 
-elif num > 0 and num % 2 != 0:
-    print("Positive Odd")
+# elif num > 0 and num % 2 != 0:
+#     print("Positive Odd")
 
-elif num < 0:
-    print("Negative Number")
+# elif num < 0:
+#     print("Negative Number")
+
+# else:
+#     print("Zero")
+
+day = str(input("Enter day : "))
+
+if day == "Monday":
+    print("Today is Monday")
+
+elif day == "Tuesday":
+    print("Today is Tuesday")
+
+elif day == "Wednesday":
+    print("Today is Wednesday")
+
+elif day == "Thursday":
+    print("Today is Thursday")
+
+elif day == "Friday":
+    print("Today is Friday")
+
+elif day == "Saturday":
+    print("Today is Saturday")
+
+elif day == "Sunday":
+    print("Today is Sunday")
 
 else:
-    print("Zero")
+    print("Invalid Input")
+
