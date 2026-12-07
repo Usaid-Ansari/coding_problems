@@ -21,11 +21,21 @@
 
 # Default Value
 
-day = 4
+# day = 4
+# match day:
+#   case 6:
+#     print("Today is Saturday")
+#   case 7:
+#     print("Today is Sunday")
+#   case _:
+#     print("Looking forward to the Weekend")
+
+# Combine Value
+day = int(input("Enter day : "))
 match day:
-  case 6:
-    print("Today is Saturday")
-  case 7:
-    print("Today is Sunday")
-  case _:
-    print("Looking forward to the Weekend")
+    case 1 | 2 | 3 | 4 | 5:
+        print("Today is Weekday")
+    case 6 | 7:
+        print("I Love weekends!..")
+    case _:
+        print("Invalid Input")
