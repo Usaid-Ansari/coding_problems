@@ -31,11 +31,26 @@
 #     print("Looking forward to the Weekend")
 
 # Combine Value
-day = int(input("Enter day : "))
+# day = int(input("Enter day : "))
+# match day:
+#     case 1 | 2 | 3 | 4 | 5:
+#         print("Today is Weekday")
+#     case 6 | 7:
+#         print("I Love weekends!..")
+#     case _:
+#         print("Invalid Input")
+
+# Challenge
+# Instructions
+# Inside the editor, complete the following steps:
+# 1.Create a variable day with the value 3
+# 2.Use a match statement to check the value of day
+# 3.Add a case 3 that prints "Wednesday"
+# 4.Add a wildcard case _ that prints "Other day"
+
+day = 3
 match day:
-    case 1 | 2 | 3 | 4 | 5:
-        print("Today is Weekday")
-    case 6 | 7:
-        print("I Love weekends!..")
-    case _:
-        print("Invalid Input")
+	case 3:
+		print("Wednesday")
+	case _:
+		print("Other day")
