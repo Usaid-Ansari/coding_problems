@@ -11,6 +11,15 @@
 #     print(i)
 
 # for loop in string
-s = "HelloWorld"
-for i in s:
-    print(i)
+# s = "HelloWorld"
+# for i in s:
+#     print(i)
+
+# for loop with else
+l = [1, 7, 8]
+
+for item in l:
+    print(item)
+
+else:
+    print("done")
