@@ -16,10 +16,19 @@
 #     print(i)
 
 # for loop with else
-l = [1, 7, 8]
+# l = [1, 7, 8]
 
-for item in l:
-    print(item)
+# for item in l:
+#     print(item)
 
-else:
-    print("done")
+# else:
+#     print("done")
+
+
+n = int(input("Enter number : "))
+
+for i in range(1, n):
+    if i % 2 == 0:
+        print(i)
+    else:
+        continue
