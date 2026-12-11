@@ -8,7 +8,13 @@
 
 #continue
 
-for i in range(10):
-    if i == 4:
+# for i in range(10):
+#     if i == 4:
+#         continue
+#     print(i)
+
+for i in range(5):
+    print("printing")
+    if i == 2:
         continue
     print(i)
