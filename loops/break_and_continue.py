@@ -13,8 +13,17 @@
 #         continue
 #     print(i)
 
+# for i in range(5):
+#     print("printing")
+#     if i == 2:
+#         continue
+#     print(i)
+
+# pass is a null statement in python 
 for i in range(5):
-    print("printing")
-    if i == 2:
-        continue
+    pass
+
+i = 0
+while i < 10:
     print(i)
+    i += 1
