@@ -1,5 +1,5 @@
 l = ["Harry", "Usaid", "Sarfaraz", "Sam Altmon"]
 
 for name in l:
-    if name.startswith("S"):
+    if name.lower().startswith("s"):
         print(f"Hello {name}")
