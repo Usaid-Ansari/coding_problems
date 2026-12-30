@@ -6,9 +6,10 @@ b = temp
 print(a, b)
 
 #  practice 
-a = 5
-b = 2
+a = 40
+b = 20
 print(a + b)
 print(a - b)
 print(a * b)
 print(a / b)
+
