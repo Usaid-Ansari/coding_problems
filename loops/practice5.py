@@ -7,7 +7,7 @@ print(a, b)
 
 #  practice 
 a = 60
-b = 20
+b = 30
 print(a + b)
 print(a - b)
 print(a * b)
