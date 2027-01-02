@@ -6,7 +6,7 @@ b = temp
 print(a, b)
 
 #  practice 
-a = 60
+a = 600
 b = 60
 print(a + b)
 print(a - b)
